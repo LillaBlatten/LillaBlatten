@@ -1,27 +1,9 @@
-<div align="center">
+# LillaBlatten
 
-# ⚡ LillaBlatten
-**Backend Architect • Java Engineer • API Designer**
+### Stack
+Java • PaperMC • Spigot • MongoDB • Redis • JDA • Maven
 
-<br>
-
-[![Discord](https://img.shields.io/badge/Discord-181717?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/kurden1891)
-[![Telegram](https://img.shields.io/badge/Telegram-181717?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/enkurd)
-[![Email](https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lillablatten@gmail.com)
-
-<br>
-
-### 🛠️ Core Engineering Stack
-`Java` • `PaperMC` • `Spigot` • `MongoDB` • `JDA` • `Redis` • `Maven`
-
----
-
-### ☕ `System.out.println(Lilla.getEnv());`
-
-```json
-{
-  "status": "ACTIVE",
-  "location": "Sweden 🇸🇪",
-  "focus": "High-load Backend Architectures",
-  "latency": "Minimal"
-}
+### Contact
+- **Discord:** `kurden1891`
+- **Telegram:** [@enkurd](https://t.me/enkurd)
+- **Email:** [lillablatten@gmail.com](mailto:lillablatten@gmail.com)

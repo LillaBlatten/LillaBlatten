@@ -1,8 +1,13 @@
-# LillaBlatten
+<div align="center">
 
-Java developer focused on Minecraft server plugins, backend systems, and Discord bots.
+# LillaBlatten
+<sub>Java developer · Minecraft plugins · Backend systems · Discord bots</sub>
+
+<br>
 
 `Java` `PaperMC` `Spigot` `MongoDB` `Redis` `JDA` `Maven`
+
+</div>
 
 ---
 

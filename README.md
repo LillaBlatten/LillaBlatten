@@ -1,9 +1,11 @@
-# LillaBlatten
+## LillaBlatten
 
-### Stack
-Java • PaperMC • Spigot • MongoDB • Redis • JDA • Maven
+> Java developer — Minecraft plugins, server backends, and Discord bots.
 
-### Contact
-- **Discord:** `kurden1891`
-- **Telegram:** [@enkurd](https://t.me/enkurd)
-- **Email:** [lillablatten@gmail.com](mailto:lillablatten@gmail.com)
+| | |
+| :--- | :--- |
+| **Stack** | `Java` · `PaperMC` · `Spigot` · `JDA` · `Maven` |
+| **Data** | `MongoDB` · `Redis` |
+| **Discord** | `kurden1891` |
+| **Telegram** | [@enkurd](https://t.me/enkurd) |
+| **Email** | [lillablatten@gmail.com](mailto:lillablatten@gmail.com) |

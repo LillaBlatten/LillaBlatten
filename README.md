@@ -1,13 +1,4 @@
-<div align="center">
-
-# LillaBlatten
-<sub>Java developer · Minecraft plugins · Backend systems · Discord bots</sub>
-
-<br>
-
-`Java` `PaperMC` `Spigot` `MongoDB` `Redis` `JDA` `Maven`
-
-</div>
+![LillaBlatten](./header.svg)
 
 ---
 
